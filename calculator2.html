@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calculator</title>
+
+<style>
+body{
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+font-family:Arial;
+background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+.calculator{
+background:black;
+width: 350px;
+border-radius:20px;
+overflow: hidden;
+height: 550px;
+}
+
+#bottom-dis{
+width:340px;
+height:10px;
+background: black;
+color:white;
+font-size:40px;
+text-align:right;
+border:none;
+margin-bottom:20px;
+padding: 10px;
+}
+
+#top-dis{
+    width:340px;
+    height:40px;
+    background: black;
+    color:white;
+    font-size:50px;
+    text-align:right;
+    border:none;
+    margin-bottom:20px;
+    padding: 10px;
+}
+
+.buttons{
+display:grid;
+grid-template-columns:repeat(4,70px);
+gap:15px;
+margin-left: 13px;
+}
+
+button{
+height:70px;
+border-radius:35px;
+border:none;
+font-size:24px;
+cursor:pointer;
+color:white;
+}
+
+.num{
+background:#1c1c1c;
+}
+
+.op{
+background:blue;
+}
+
+.equal{
+background:blue;
+
+}
+
+.ac{
+background:blue;
+
+}
+
+.stop{
+    background-color: blue;
+}
+.func{
+background: #1c1c1c;
+grid-column: span 2;
+}
+
+.zero{
+grid-column: span 2;
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="calculator">
+    <div class="display">
+        <input type="text" id="top-dis" readonly>
+        <input type="text" id="bottom-dis" readonly>
+        
+    </div>
+
+
+<div class="buttons">
+
+<button class="num">7</button>
+<button class="num">8</button>
+<button class="num">9</button>
+<button class="op">÷</button>
+
+<button class="num">4</button>
+<button class="num">5</button>
+<button class="num">6</button>
+<button class="op">×</button>
+
+<button class="num">1</button>
+<button class="num">2</button>
+<button class="num">3</button>
+<button class="op">-</button>
+
+<button class="num zero">0</button>
+<button class="stop">.</button>
+<button class="op">+</button>
+
+<button class="func">⌫</button>
+<button class="ac">Ac</button>
+<button class="equal">=</button>
+
+
+
+</div>
+
+</div>
+
+<script src="./js/calculator2.js"></script>
+
+</body>
+</html>

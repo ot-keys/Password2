@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #cal-sec{
+            width: 500px;
+            margin: 0 auto;
+            background-color: aqua;
+            height: 300px;
+            padding: 30px;
+        }
+    </style>
+</head>
+<body>
+     <section id="cal-sec">
+        <h1>Result <span id="result">0</span></h1>
+        <label for="">first number</label>
+        <input type="text" id="first-numb">
+        <br><br>
+        <label for="">second number</label>
+        <input type="text" id="second-numb">
+        <br><br>
+        <label for="">Choose operator</label>
+        <select name="" id="operator">
+        <option value="">Choose</option>
+        <option value="add">Add</option>
+        <option value="subtract">Subtract</option>
+        <option value="divide">Divide</option>
+        <option value="multiply">Multiply</option>
+    </select>
+
+    <br><br>
+    <button id="cal-btn">Calculate</button>
+</section>
+
+<script src="./js/cal.js"></script>
+</body>
+</html>

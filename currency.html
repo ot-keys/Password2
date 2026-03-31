@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Currency converter</title>
+    <style>
+      #cal-sec {
+        width: 500px;
+        margin: 0 auto;
+        background-color: aqua;
+        height: 300px;
+        padding: 30px;
+      }
+    </style>
+  </head>
+  <body>
+    <section id="cal-sec">
+      <h1>Result <span id="result">0</span></h1>
+      <label for="">Amount</label>
+      <input type="text" id="amount" />
+      <br /><br />
+      <label for="">Choose currency</label>
+      <select name="" id="currency">
+        <option value="">Choose</option>
+        <option value="usd">USD</option>
+        <option value="cad">CAD</option>
+        <option value="eur">EUR</option>
+        <option value="gpd">GPD</option>
+      </select>
+
+      <br /><br />
+      <button id="cal-btn">Convert</button>
+    </section>
+
+    <script src="./js/currency.js"></script>
+  </body>
+</html>
